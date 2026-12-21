@@ -11,7 +11,7 @@
 ![PDF Split](https://img.shields.io/badge/PDF-Split-blue?style=for-the-badge)
 ![Text Extraction](https://img.shields.io/badge/Text-Extraction-green?style=for-the-badge)
 ![AES-256 Encryption](https://img.shields.io/badge/AES--256-Encryption-teal?style=for-the-badge)
-![PDF Watermarking](https://img.shields.io/badge/PDF-Watermarking-blueviolet?style=for-the-badgserve
+![PDF Watermarking](https://img.shields.io/badge/PDF-Watermarking-blueviolet?style=for-the-badge)
 
 A modern, browser-based PDF management platform designed to view, organize, and manipulate PDF documents entirely within the user's browser. Leveraging client-side file processing and binary data manipulation, the application eliminates the need for server-side processing or external file uploads. By keeping all document operations local to the user's device, it prioritizes user privacy, data security, and a seamless document management experience.
 
