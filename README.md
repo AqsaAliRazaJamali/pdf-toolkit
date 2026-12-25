@@ -13,7 +13,7 @@
 ![AES-256 Encryption](https://img.shields.io/badge/AES--256-Encryption-teal?style=for-the-badge)
 ![PDF Watermarking](https://img.shields.io/badge/PDF-Watermarking-blueviolet?style=for-the-badge)
 
-A modern, browser-based PDF management platform designed to view, organize, and manipulate PDF documents entirely on the client side. Built using client-side file processing and binary data manipulation, the application eliminates the need for server-side processing or external file uploads. All document operations are performed locally on the user's device, ensuring enhanced data privacy and security while providing a seamless, efficient, and user-friendly PDF management experience.
+A modern, browser-based PDF management platform designed to view, organize, and manipulate PDF documents entirely on the client side. Built around client-side file processing and binary data manipulation, the application eliminates the need for server-side processing or external file uploads. All document operations are performed locally on the user's device, enhancing data privacy and security while delivering a seamless, efficient, and user-friendly PDF management experience.
 
 🚀 **[Live Demo](https://vercel.com/aqsa-jamali-s-projects/pdf-toolkit)**
 
